@@ -1,6 +1,6 @@
 # Dune-Universe
 
-An unofficial fan guide to Dune films, television series, novels and games. Version 1.1.1.
+An unofficial fan guide to Dune films, television series, novels and games. Version 1.1.2.
 
 ## Running the PWA
 

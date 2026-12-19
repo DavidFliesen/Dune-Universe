@@ -21,3 +21,13 @@
 @media(max-width:520px){.feature{grid-template-columns:1fr}.feature-art img{min-height:0;max-height:240px;aspect-ratio:16/9}.book{grid-template-columns:95px 1fr}.documentary{grid-template-columns:1fr}.documentary img{max-height:235px}.item .inside{padding:18px}}
 
 .screen-grid .media-art{aspect-ratio:4/3}.screen-grid .media-art img{object-position:50% 54%}
+
+/* The cinematic title artwork is displayed without cropping or overlapping text. */
+.hero{min-height:0;background:#120e0a;display:block;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .hero-title{margin:0 auto;max-width:1440px;padding:0;font-size:inherit;line-height:0;letter-spacing:normal}
+.hero-title img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:contain}
+.hero-inner{max-width:1180px;margin:auto;padding:22px 30px 26px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.hero-copy{max-width:590px;margin:0;font-size:17px;line-height:1.55}
+.hero-inner .actions{flex-shrink:0}
+@media(max-width:850px){.hero-inner{padding:20px;flex-direction:column;align-items:flex-start;gap:16px}.hero-copy{font-size:16px}.hero-inner .actions{flex-shrink:1}}
+@media(max-width:520px){.hero-inner{padding:18px 20px 22px}.hero-inner .actions{width:100%;gap:8px}.hero-inner .btn{flex:1;padding-inline:9px;font-size:13px}}
