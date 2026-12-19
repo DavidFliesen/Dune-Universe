@@ -22,12 +22,9 @@
 
 .screen-grid .media-art{aspect-ratio:4/3}.screen-grid .media-art img{object-position:50% 54%}
 
-/* The cinematic title artwork is displayed without cropping or overlapping text. */
-.hero{min-height:0;background:#120e0a;display:block;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero .hero-title{margin:0 auto;max-width:1440px;padding:0;font-size:inherit;line-height:0;letter-spacing:normal}
-.hero-title img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:contain}
-.hero-inner{max-width:1180px;margin:auto;padding:22px 30px 26px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-.hero-copy{max-width:590px;margin:0;font-size:17px;line-height:1.55}
-.hero-inner .actions{flex-shrink:0}
-@media(max-width:850px){.hero-inner{padding:20px;flex-direction:column;align-items:flex-start;gap:16px}.hero-copy{font-size:16px}.hero-inner .actions{flex-shrink:1}}
-@media(max-width:520px){.hero-inner{padding:18px 20px 22px}.hero-inner .actions{width:100%;gap:8px}.hero-inner .btn{flex:1;padding-inline:9px;font-size:13px}}
+/* Compact original homepage, with live gold title typography over the desert scene. */
+.hero .hero-title{font-family:Georgia,'Times New Roman',serif;font-size:clamp(43px,5.55vw,80px);font-weight:400;letter-spacing:-.045em;line-height:1.03;text-transform:uppercase;margin:0 0 13px;color:#f8d99a;background:linear-gradient(180deg,#fff2ce 5%,#eec98a 30%,#bf7a31 55%,#f9d69a 72%,#e9b86b 95%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 3px 8px #0e090580);max-width:max-content}
+.hero-subtitle{display:flex;align-items:center;flex-wrap:wrap;gap:.6em;margin:0 0 29px;font-size:clamp(13px,1.3vw,18px);font-weight:650;letter-spacing:.15em;text-transform:uppercase;color:#f5d6a4}
+.hero-subtitle span{color:var(--accent)}
+.hero .hero-copy{max-width:475px}
+@media(max-width:520px){.hero .hero-title{font-size:clamp(33px,8.5vw,44px);letter-spacing:-.055em}.hero-subtitle{font-size:12px;letter-spacing:.09em;gap:.5em;margin-bottom:22px}.hero-inner{padding:45px 22px 75px}.hero .hero-copy{max-width:100%}}
